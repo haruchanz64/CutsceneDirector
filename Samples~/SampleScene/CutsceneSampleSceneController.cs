@@ -12,6 +12,7 @@ namespace CutsceneDirector.Samples.SampleScene
     /// Builds and plays a self-contained runtime demo cutscene showcasing dynamic camera shots,
     /// fade/letterbox overlays, subtitles, skip locks, and skip-aware events.
     /// </summary>
+    [ExecuteAlways]
     [RequireComponent(typeof(CutsceneDirectorManager))]
     public sealed class CutsceneSampleSceneController : MonoBehaviour
     {
@@ -19,20 +20,28 @@ namespace CutsceneDirector.Samples.SampleScene
         private CutsceneAsset _runtimeCutscene;
         private TimelineAsset _runtimeTimeline;
 
+        private void OnEnable()
+        {
+            ApplyActiveRenderPipelineDefaultMaterial();
+        }
+
         private void Awake()
         {
-            _manager = GetComponent<CutsceneDirectorManager>();
             ApplyActiveRenderPipelineDefaultMaterial();
+            if (!Application.isPlaying) return;
+            _manager = GetComponent<CutsceneDirectorManager>();
         }
 
         private void Start()
         {
+            if (!Application.isPlaying) return;
             BuildRuntimeDemoCutscene();
             _manager.Play(_runtimeCutscene);
         }
 
         private void OnDestroy()
         {
+            if (!Application.isPlaying) return;
             if (_runtimeCutscene != null) Destroy(_runtimeCutscene);
             if (_runtimeTimeline != null) Destroy(_runtimeTimeline);
         }
@@ -113,6 +122,7 @@ namespace CutsceneDirector.Samples.SampleScene
 
         private void OnGUI()
         {
+            if (!Application.isPlaying || _manager == null) return;
             GUILayout.BeginArea(new Rect(16f, 16f, 280f, 150f), "CutsceneDirector Sample", GUI.skin.window);
             if (GUILayout.Button("Replay Cutscene"))
             {
@@ -135,11 +145,14 @@ namespace CutsceneDirector.Samples.SampleScene
 
         private static void ApplyActiveRenderPipelineDefaultMaterial()
         {
-            var rp = GraphicsSettings.defaultRenderPipeline;
+            var rp = GraphicsSettings.currentRenderPipeline ?? GraphicsSettings.defaultRenderPipeline;
             if (rp == null || rp.defaultMaterial == null) return;
             foreach (var renderer in FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None))
             {
-                if (renderer.sharedMaterial == null || renderer.sharedMaterial.name == "Default-Material")
+                if (renderer.sharedMaterial == null ||
+                    renderer.sharedMaterial.name == "Default-Material" ||
+                    renderer.sharedMaterial.shader == null ||
+                    renderer.sharedMaterial.shader.name == "Hidden/InternalErrorShader")
                 {
                     renderer.sharedMaterial = rp.defaultMaterial;
                 }
