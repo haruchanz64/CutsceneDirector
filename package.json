@@ -1,11 +1,11 @@
 {
-  "name":  "com.haruchanz64.cutscene-director",
-  "version":  "1.0.0",
-  "displayName":  "CutsceneDirector",
-  "description":  "Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip checkpoints and locks, custom tracks/markers, uGUI presenters, optional InputSystem/EventScript bridges, and a UI Toolkit workbench.",
-  "unity":  "6000.0",
-  "license":  "MIT",
-  "keywords":  [
+  "name": "com.haruchanz64.cutscene-director",
+  "version": "1.0.0",
+  "displayName": "CutsceneDirector",
+  "description": "Unity Timeline cutscene orchestration layer with priority queuing, dynamic actor binding, skip checkpoints and locks, custom tracks/markers, uGUI presenters, optional InputSystem/EventScript bridges, and a UI Toolkit workbench.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
           "cutscene",
           "timeline",
           "playable-director",
@@ -15,24 +15,19 @@
           "ui-toolkit",
           "unity-tool"
         ],
-  "dependencies":  {
-            "com.unity.timeline":  "1.8.0",
-            "com.unity.ugui":  "2.0.0"
+  "dependencies": {
+            "com.unity.timeline": "1.8.0",
+            "com.unity.ugui": "2.0.0"
           },
-  "author":  {
-          "name":  "haruchanz64",
-          "url":  "https://haruchanz64.github.io"
-        },
-  "samples":  [
+  "author": {
+         "name": "haruchanz64",
+         "url": "https://haruchanz64.github.io"
+       },
+  "samples": [
           {
-            "displayName":  "Sample Scene",
-            "description":  "Ready-to-play SampleScene with CutsceneDirectorManager, overlay/subtitle/audio presenters, camera shot actors, and a runtime demo cutscene.",
-            "path":  "Samples~/SampleScene"
-          },
-          {
-            "displayName":  "QuickStart Demo",
-            "description":  "Programmatic QuickStart demo generator creating a playable cutscene scene with fade/letterbox, subtitle, camera shot, skip-lock, checkpoint, and signal tracks plus a sample ICutsceneGate.",
-            "path":  "Samples~/QuickStartDemo"
+            "displayName": "Sample Scene",
+            "description": "Ready-to-play SampleScene with CutsceneDirectorManager, presenters, camera shot actors, plus QuickStart demo generator and gate scripts.",
+            "path": "Samples~/SampleScene"
           }
         ]
 }
