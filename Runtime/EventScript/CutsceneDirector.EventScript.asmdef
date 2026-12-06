@@ -16,7 +16,7 @@
   ],
   "versionDefines": [
     {
-      "name": "com.haruchanz64.event-scripting",
+      "name": "com.haruchanz64.event-script",
       "expression": "1.0.0",
       "define": "CUTSCENE_DIRECTOR_EVENT_SCRIPT"
     }

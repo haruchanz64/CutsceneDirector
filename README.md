@@ -1,4 +1,4 @@
-# CutsceneDirector (`com.haruchanz64.cutscene-director`)
+# CutsceneDirector
 
 A Unity 6 **Unity Timeline orchestration layer** wrapping `PlayableDirector` and `TimelineAsset` with production cutscene management: priority queuing, dynamic actor binding, skip checkpoints & non-skippable locks, gameplay lock gates, custom tracks/markers, built-in uGUI presenters, optional `InputSystem` and `EventScript` bridges, and a 3-tab UI Toolkit Workbench.
 
@@ -25,7 +25,7 @@ A Unity 6 **Unity Timeline orchestration layer** wrapping `PlayableDirector` and
   - **Audio Cues:** `CutsceneAudioTrack` (SFX one-shots and BGM fade-in/out via `ICutsceneAudioPresenter` with skip policies).
 - **Optional Zero-Coupling Bridges (`versionDefines`)**
   - `CutsceneDirector.InputSystem`: `InputSystemCutsceneInputAdapter` (enabled automatically when `com.unity.inputsystem` is installed).
-  - `CutsceneDirector.EventScript`: `PlayCutsceneEventCommand` & `TriggerEventScriptCutsceneAction` (enabled automatically when `com.haruchanz64.event-scripting` is installed).
+  - `CutsceneDirector.EventScript`: `PlayCutsceneEventCommand` & `TriggerEventScriptCutsceneAction` (enabled automatically when `com.haruchanz64.event-script` is installed).
 - **UI Toolkit Workbench (`Tools > Cutscene Director > Cutscene Workbench`)**
   - **Catalog & Validator** (project assets + scene rigs, missing bindings, broken jump labels, duplicate IDs).
   - **Dry-Run Simulator** (simulate skip locks, checkpoints, and `ExecuteOnSkip` actions in EditMode).
