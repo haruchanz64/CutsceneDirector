@@ -1,0 +1,25 @@
+{
+  "name": "CutsceneDirector.EventScript",
+  "rootNamespace": "CutsceneDirector.EventScriptBridge",
+  "references": [
+    "CutsceneDirector.Runtime",
+    "EventScript.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "CUTSCENE_DIRECTOR_EVENT_SCRIPT"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.haruchanz64.event-scripting",
+      "expression": "1.0.0",
+      "define": "CUTSCENE_DIRECTOR_EVENT_SCRIPT"
+    }
+  ],
+  "noEngineReferences": false
+}

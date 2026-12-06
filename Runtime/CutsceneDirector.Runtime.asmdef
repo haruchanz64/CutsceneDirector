@@ -1,0 +1,17 @@
+{
+  "name": "CutsceneDirector.Runtime",
+  "rootNamespace": "CutsceneDirector.Runtime",
+  "references": [
+    "Unity.Timeline",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

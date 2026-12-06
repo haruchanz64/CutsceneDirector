@@ -1,0 +1,25 @@
+{
+  "name": "CutsceneDirector.InputSystem",
+  "rootNamespace": "CutsceneDirector.InputSystemBridge",
+  "references": [
+    "CutsceneDirector.Runtime",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "CUTSCENE_DIRECTOR_INPUT_SYSTEM"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.inputsystem",
+      "expression": "1.0.0",
+      "define": "CUTSCENE_DIRECTOR_INPUT_SYSTEM"
+    }
+  ],
+  "noEngineReferences": false
+}
