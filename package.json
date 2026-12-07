@@ -25,9 +25,9 @@
        },
   "samples": [
           {
-            "displayName": "Sample Scene",
+            "displayName": "Sample",
             "description": "Ready-to-play SampleScene with CutsceneDirectorManager, presenters, camera shot actors, plus QuickStart demo generator and gate scripts.",
-            "path": "Samples~/SampleScene"
+            "path": "Samples~/Sample"
           }
         ]
 }
