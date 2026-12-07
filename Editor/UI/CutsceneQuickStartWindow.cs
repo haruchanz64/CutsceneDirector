@@ -34,7 +34,6 @@ namespace CutsceneDirector.Editor.UI
             }
         }
 
-        [MenuItem("Tools/Cutscene Director/Quick Start Guide", false, 139)]
         public static void OpenWindow()
         {
             var window = GetWindow<CutsceneQuickStartWindow>(true, "Cutscene Director — Quick Start");
